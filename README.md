@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Sahan 
 
-<!--
-**sahan125/sahan125** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a 3rd-year Bachelor of Information and Communication Technology (BICT) undergraduate at Rajarata University of Sri Lanka. I enjoy building practical full-stack web applications and learning how systems work under the hood.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack
+- **Languages:** Python, JavaScript/TypeScript, SQL, Java, C#
+- **Web & Frameworks:** Next.js, FastAPI, HTML/CSS
+- **Databases & Tools:** MySQL, SQLite, Supabase, Git, GitHub, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Currently Working On
+- Building a full-stack project with authentication, REST APIs, and cloud deployment.
+- Strengthening my foundations in SQL, debugging, and unit testing.
+
+#### 📫 Connect with Me
+- **LinkedIn:** www.linkedin.com/in/sahan-jayasooriya-5a87031a1
+- **Email:** sahanjayasooriya099@gmail.com
